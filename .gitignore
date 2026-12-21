@@ -1,0 +1,9 @@
+# build artifacts
+build/
+*.o
+*.so
+__pycache__/
+
+# host junk
+Thumbs.db
+.DS_Store

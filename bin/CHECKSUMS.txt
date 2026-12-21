@@ -1,0 +1,14 @@
+ghost_s28:      weapon binary (exploit build, kernel 4.14.180-perf+ C.23 only)
+su:             static su daemon (aarch64, glibc-static; pipe-mode client fix)
+su_client_fs:   libc-free su client for APP contexts (deployed to /product/bin;
+                see exploit/src/su_client_freestanding.c - survives the zygote
+                seccomp filter that silently kills glibc-static children)
+launch.sh:      on-device race launcher
+80ba161fd1cdb8952193a9df3dd51d26  ghost_s28
+87b60f3963cd6fbb42303032ef14d218290f7a3f65e176756bb840e932471d74  ghost_s28 (sha256)
+1f9219f7293dfd5588dcff196b6ba4a1  launch.sh
+cff8ff4b5ed0042f675b9673763d673a23da0018c530af7804d17e35b2f42af1  launch.sh (sha256)
+208eb2125c728959d0161457feee6edd  su
+27669fd65c68cf32c82983e50ac998bdb705746d13ee0122c22c6250d9c6dde3  su (sha256)
+2ec531644bce71b2e4c891e24d14cca0  su_client_fs
+c583b57e86bc8356154e21cc55bde104bb13cc9f86b6ef14c642f367f9ed243c  su_client_fs (sha256)
