@@ -443,6 +443,21 @@ The RMX2063 port itself (4.14-Qualcomm rework, KGSL leak, reclaim
 choreography, OPLUS_ROOT_CHECK bypass, write-only configfs primitive, su
 daemon) is original work for this repository.
 
-## 11. License
+## 11. Support / Donate
+
+If this work saved you time and you'd like to say thanks, crypto donations are
+welcome (entirely optional). Double-check the network before sending — funds
+sent on the wrong chain are lost.
+
+| Coin | Network | Address | Wallet |
+|------|---------|---------|--------|
+| USDT | Tron (TRC20) | `TVfoP2eLkeM2zW38Zf6g4VRQKpV4VxFjH2` | Bybit |
+| USDT | TON | `UQB08EChq3dHr2MF5vCP_23uQJTKTX6Hwk_Tnv_VQUuFjdQl` | Bybit |
+| USDT | TON | `UQBJTfcd5o78HGkJeJnPxeDZPsQA-5USQrRW65XhyWUa2BYb` | Telegram Wallet |
+
+> All addresses use the upgraded TON format / native chains — **no Memo/Tag
+> required.** Pick whichever network you already hold USDT on.
+
+## 12. License
 
 Apache-2.0 — see [LICENSE](LICENSE).
