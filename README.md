@@ -1,4 +1,4 @@
-# Temporary root for realme 6 Pro (RMX2063, firmware C.23)
+# Temporary root for realme 6 Pro (RMX2063 / RMX2061, firmware C.23)
 
 A complete, reproducible **temporary root** (kernel LPE) for the **locked,
 stock** realme 6 Pro RMX2063 on firmware **C.23** — no bootloader unlock, no
@@ -31,6 +31,11 @@ bypass of OPPO's in-kernel anti-root monitor.
 | Kernel           | `4.14.180-perf+ #1 SMP PREEMPT Thu Apr 14 18:16:48 CST 2022` (aarch64) |
 | Fingerprint      | `realme/RMX2063RU/RMX2063L1:11/RKQ1.201112.002/1649930822385:user/release-keys` |
 | Bootloader state | **locked** (verified boot green, dm-verity enforcing) |
+
+**Also confirmed working (2026-12): RMX2061** — the realme 6 Pro variant with
+the same SM7125 SoC. Same tool, same binaries, same `oppo-rmx2063-c23`
+offsets: its C.23 firmware ships the same kernel build, so no changes are
+needed.
 
 The kernel symbol offsets in `exploit/targets/oppo-rmx2063-c23/target.h` are
 **build-specific**: they are taken from the exact kernel image above. A
